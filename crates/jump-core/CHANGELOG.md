@@ -5,6 +5,12 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the crate
 follows [Semantic Versioning](https://semver.org/). The `jump` application
 keeps its own changelog at the repository root.
 
+## [2.1.5] - 2026-11-28
+
+### Changed
+
+- The minimum supported Rust version is 1.100.1, raised from 1.100.0.
+
 ## [2.1.4] - 2026-11-21
 
 ### Changed
