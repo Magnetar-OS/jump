@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- Rebuilt against the current COSMIC libraries (libcosmic `009fb9d`).
 - Built with Rust 1.100.1, now the minimum supported version (was 1.100.0).
 - Watches the plugin directory with notify 9. jump-core 2.1.5
   carries the new minimum Rust version.
