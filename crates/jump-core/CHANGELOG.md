@@ -5,6 +5,14 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the crate
 follows [Semantic Versioning](https://semver.org/). The `jump` application
 keeps its own changelog at the repository root.
 
+## [3.0.0] - 2026-12-16
+
+### Changed
+
+- **Breaking:** reads and writes its indexes through rusqlite 0.44 (bundled
+  SQLite). `content::Error` carries a rusqlite 0.44 `rusqlite::Error`, and an
+  application linking rusqlite itself has to be on 0.44 too.
+
 ## [2.1.5] - 2026-11-28
 
 ### Changed
