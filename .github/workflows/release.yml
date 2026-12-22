@@ -30,7 +30,7 @@ concurrency:
 
 jobs:
   release:
-    uses: entro314-labs/linux-release-kit/.github/workflows/release.yml@0bd0572b3fb6810ca4a0972d8e0857faab7f3928
+    uses: entro314-labs/linux-release-kit/.github/workflows/release.yml@8697a3c5eaa730b4b93582883ea513590f25377f
     permissions:
       contents: write
       id-token: write        # build-provenance attestation (Sigstore)
@@ -68,7 +68,7 @@ jobs:
   # shared across all entro314-labs apps.
   arch-repo:
     needs: release
-    uses: entro314-labs/linux-release-kit/.github/workflows/arch-repo.yml@0bd0572b3fb6810ca4a0972d8e0857faab7f3928
+    uses: entro314-labs/linux-release-kit/.github/workflows/arch-repo.yml@8697a3c5eaa730b4b93582883ea513590f25377f
     with:
       tag: ${{ inputs.tag || '' }}
       product_name: 'jump'
@@ -91,7 +91,7 @@ jobs:
   # at the time of wiring — this stays dormant until the key lands).
   aur:
     needs: release
-    uses: entro314-labs/linux-release-kit/.github/workflows/aur.yml@0bd0572b3fb6810ca4a0972d8e0857faab7f3928
+    uses: entro314-labs/linux-release-kit/.github/workflows/aur.yml@8697a3c5eaa730b4b93582883ea513590f25377f
     with:
       tag: ${{ inputs.tag || '' }}
       pkgname: 'jump-bin'
