@@ -8,7 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
-- Built on rusqlite 0.44 and zbus 6.6. jump-core 3.0.0 carries the rusqlite
+- Built on rusqlite 0.44 and zbus 6.8. jump-core 3.0.0 carries the rusqlite
   move: its content-index error exposes `rusqlite::Error`, so the new
   rusqlite is a breaking change for the crate.
 
