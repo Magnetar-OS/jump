@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.3.8] - 2026-12-26
+
 ### Changed
 
 - Rebuilt against the current COSMIC libraries (libcosmic `ea55b48`).
@@ -332,7 +334,8 @@ All notable changes to this project are documented here. The format follows
   updates with Alfred's `rerun` (re-query on an interval, clamped 0.5–5 s,
   while the query is on screen).
 
-[Unreleased]: https://github.com/Magnetar-OS/jump/compare/v1.3.7...HEAD
+[Unreleased]: https://github.com/Magnetar-OS/jump/compare/v1.3.8...HEAD
+[1.3.8]: https://github.com/Magnetar-OS/jump/compare/v1.3.7...v1.3.8
 [1.3.7]: https://github.com/Magnetar-OS/jump/compare/v1.3.6...v1.3.7
 [1.3.6]: https://github.com/Magnetar-OS/jump/compare/v1.3.5...v1.3.6
 [1.3.5]: https://github.com/Magnetar-OS/jump/compare/v1.3.4...v1.3.5
