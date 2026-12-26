@@ -111,7 +111,9 @@ impl ksni::Tray for Tray {
             StandardItem {
                 label: jump::fl!("tray-clear-content-index"),
                 icon_name: "edit-delete-symbolic".into(),
-                activate: Box::new(|tray: &mut Self, _xdg_token| tray.send(Action::ClearContentIndex)),
+                activate: Box::new(|tray: &mut Self, _xdg_token| {
+                    tray.send(Action::ClearContentIndex)
+                }),
                 ..Default::default()
             }
             .into(),
