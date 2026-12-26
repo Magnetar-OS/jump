@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- Rebuilt against the current COSMIC libraries (libcosmic `ea55b48`).
 - Built with Rust 1.101.0, now the minimum supported version (was 1.100.1).
 - Built on zbus 6.9 and ksni 0.4, whose tray callbacks now receive the XDG
   activation token.
