@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Built with Rust 1.101.0, now the minimum supported version (was 1.100.1).
+- Built on zbus 6.9 and ksni 0.4, whose tray callbacks now receive the XDG
+  activation token.
+- jump-core 3.0.1 carries the new minimum Rust version.
+
 ## [1.3.7] - 2026-12-22
 
 ### Changed

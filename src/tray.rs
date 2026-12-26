@@ -70,7 +70,7 @@ impl ksni::Tray for Tray {
         }
     }
 
-    fn activate(&mut self, _x: i32, _y: i32) {
+    fn activate(&mut self, _x: i32, _y: i32, _xdg_token: Option<String>) {
         self.send(Action::Toggle);
     }
 
@@ -81,14 +81,14 @@ impl ksni::Tray for Tray {
             StandardItem {
                 label: jump::fl!("tray-search"),
                 icon_name: "system-search-symbolic".into(),
-                activate: Box::new(|tray: &mut Self| tray.send(Action::Toggle)),
+                activate: Box::new(|tray: &mut Self, _xdg_token| tray.send(Action::Toggle)),
                 ..Default::default()
             }
             .into(),
             StandardItem {
                 label: jump::fl!("tray-applications"),
                 icon_name: "view-app-grid-symbolic".into(),
-                activate: Box::new(|tray: &mut Self| tray.send(Action::ShowLaunchpad)),
+                activate: Box::new(|tray: &mut Self, _xdg_token| tray.send(Action::ShowLaunchpad)),
                 ..Default::default()
             }
             .into(),
@@ -96,7 +96,7 @@ impl ksni::Tray for Tray {
             StandardItem {
                 label: jump::fl!("tray-settings"),
                 icon_name: "preferences-system-symbolic".into(),
-                activate: Box::new(|tray: &mut Self| tray.send(Action::Settings)),
+                activate: Box::new(|tray: &mut Self, _xdg_token| tray.send(Action::Settings)),
                 ..Default::default()
             }
             .into(),
@@ -104,21 +104,21 @@ impl ksni::Tray for Tray {
             StandardItem {
                 label: jump::fl!("tray-rebuild-index"),
                 icon_name: "view-refresh-symbolic".into(),
-                activate: Box::new(|tray: &mut Self| tray.send(Action::RebuildIndex)),
+                activate: Box::new(|tray: &mut Self, _xdg_token| tray.send(Action::RebuildIndex)),
                 ..Default::default()
             }
             .into(),
             StandardItem {
                 label: jump::fl!("tray-clear-content-index"),
                 icon_name: "edit-delete-symbolic".into(),
-                activate: Box::new(|tray: &mut Self| tray.send(Action::ClearContentIndex)),
+                activate: Box::new(|tray: &mut Self, _xdg_token| tray.send(Action::ClearContentIndex)),
                 ..Default::default()
             }
             .into(),
             StandardItem {
                 label: jump::fl!("tray-clear-clipboard"),
                 icon_name: "edit-clear-all-symbolic".into(),
-                activate: Box::new(|tray: &mut Self| tray.send(Action::ClearClipboard)),
+                activate: Box::new(|tray: &mut Self, _xdg_token| tray.send(Action::ClearClipboard)),
                 ..Default::default()
             }
             .into(),
@@ -126,7 +126,7 @@ impl ksni::Tray for Tray {
             StandardItem {
                 label: jump::fl!("tray-quit"),
                 icon_name: "application-exit-symbolic".into(),
-                activate: Box::new(|tray: &mut Self| tray.send(Action::Quit)),
+                activate: Box::new(|tray: &mut Self, _xdg_token| tray.send(Action::Quit)),
                 ..Default::default()
             }
             .into(),
